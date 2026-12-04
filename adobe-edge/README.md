@@ -34,7 +34,7 @@ until the fork supports React Native's SPM tooling; see the base player's
 With Swift Package Manager (SPM) on iOS:
 
 1. Complete the base player's
-   [SPM setup](https://github.com/THEOplayer/react-native-theoplayer/blob/6b98ad9f1e1ed786861bc73d15fb43c895ec3ba0/doc/creating-minimal-app.md#compatible-player-package).
+   [SPM setup](https://github.com/THEOplayer/react-native-theoplayer/blob/master/doc/creating-minimal-app.md#compatible-player-package).
 2. Leave autolinking **enabled** for this connector and its
    `react-native-device-info` peer dependency.
 3. Ensure the app's `react-native-device-info` dependency supports SPM; see the note below.
@@ -47,7 +47,7 @@ Its manifest selects Adobe's 5.x `AEPCore`, `AEPServices`,
 `AEPEdge`, `AEPEdgeIdentity`, and `AEPEdgeMedia` products, matching the existing
 CocoaPods SDK major version.
 
-This setup requires a base player release with SPM support, Swift tools 6.1 or
+This setup requires `react-native-theoplayer` 11.11.0 or later, Swift tools 6.1 or
 later, and an iOS deployment target of 16 or later. It assumes normal
 npm folders at `<app>/node_modules/@theoplayer/react-native-analytics-adobe-edge`
 and `<app>/node_modules/react-native-theoplayer`, with RN's React package at

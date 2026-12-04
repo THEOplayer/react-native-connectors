@@ -95,7 +95,7 @@ setup described above:
 After installing the connector's npm package:
 
 1. Complete the base player's
-   [SPM setup](https://github.com/THEOplayer/react-native-theoplayer/blob/6b98ad9f1e1ed786861bc73d15fb43c895ec3ba0/doc/creating-minimal-app.md#compatible-player-package).
+   [SPM setup](https://github.com/THEOplayer/react-native-theoplayer/blob/master/doc/creating-minimal-app.md#compatible-player-package).
 2. Copy the SDK-package template from the installed connector, running these
    commands from the app root:
 
@@ -127,7 +127,7 @@ variants together.
 The tested 1.4.0 archive uses `AdScriptApiClient.xcframework` and references
 Apple's advertising-ID APIs; a separate no-IDFA archive has not been validated.
 
-This setup requires Swift tools 6.1 or later, an SPM-enabled base-player build,
+This setup requires Swift tools 6.1 or later, `react-native-theoplayer` 11.11.0 or later,
 and an iOS deployment target of 16 or later, subject to the supplied
 SDK's own requirements. It assumes the connector is installed at
 `<app>/node_modules/@theoplayer/react-native-analytics-adscript`, the player at

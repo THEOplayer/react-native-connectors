@@ -74,7 +74,7 @@ until the fork supports React Native's SPM tooling; see the base player's
 With Swift Package Manager (SPM) on iOS:
 
 1. Complete the base player's
-   [SPM setup](https://github.com/THEOplayer/react-native-theoplayer/blob/6b98ad9f1e1ed786861bc73d15fb43c895ec3ba0/doc/creating-minimal-app.md#compatible-player-package).
+   [SPM setup](https://github.com/THEOplayer/react-native-theoplayer/blob/master/doc/creating-minimal-app.md#compatible-player-package).
 2. Leave autolinking **enabled** for
    `@theoplayer/react-native-analytics-gemius`.
 3. Run `npx --no-install react-native spm sync` from the app root, then build and
@@ -90,8 +90,8 @@ using product `GemiusSDK` at version 2.5.0 or newer, below 3.0. SwiftPM also res
 manifest, but iOS builds link only `GemiusSDK`.
 The JavaScript configuration and reporting API are unchanged.
 
-Use an SPM-enabled base-player archive; older player archives without a manifest
-cannot be used with this setup. It requires Swift tools 6.1 or later and
+Use `react-native-theoplayer` 11.11.0 or later; earlier player releases do not
+include SPM support. It requires Swift tools 6.1 or later and
 an iOS deployment target of 16 or later, subject to vendor SDK
 requirements. The supported layout places the connector at
 `<app>/node_modules/@theoplayer/react-native-analytics-gemius`, the base player at
