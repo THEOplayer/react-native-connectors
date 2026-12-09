@@ -29,7 +29,7 @@ until the fork supports React Native's SPM tooling; see the base player's
 With Swift Package Manager (SPM) on iOS:
 
 1. Complete the base player's
-   [SPM setup](https://github.com/THEOplayer/react-native-theoplayer/blob/6b98ad9f1e1ed786861bc73d15fb43c895ec3ba0/doc/creating-minimal-app.md#compatible-player-package).
+   [SPM setup](https://github.com/THEOplayer/react-native-theoplayer/blob/master/doc/creating-minimal-app.md#compatible-player-package).
 2. Leave autolinking **enabled** for `@theoplayer/react-native-analytics-bitmovin`.
 3. Run `npx --no-install react-native spm sync` from the app root, then build and
    run the Xcode project.
@@ -40,7 +40,7 @@ required. Its manifest selects Bitmovin's 3.x
 `THEOplayerCollector` product, which includes `CoreCollector` transitively.
 It does not select Bitmovin's own player or AVFoundation collector products.
 
-This setup requires a base player release with SPM support, Swift tools 6.1 or
+This setup requires `react-native-theoplayer` 11.11.0 or later, Swift tools 6.1 or
 later, and an iOS deployment target of 16 or later. It assumes normal
 npm folders at `<app>/node_modules/@theoplayer/react-native-analytics-bitmovin`
 and `<app>/node_modules/react-native-theoplayer`, with RN's React package at

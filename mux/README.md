@@ -25,7 +25,7 @@ Mux reporting on tvOS is not available until then.
 With Swift Package Manager (SPM) on iOS:
 
 1. Complete the base player's
-   [SPM setup](https://github.com/THEOplayer/react-native-theoplayer/blob/6b98ad9f1e1ed786861bc73d15fb43c895ec3ba0/doc/creating-minimal-app.md#compatible-player-package).
+   [SPM setup](https://github.com/THEOplayer/react-native-theoplayer/blob/master/doc/creating-minimal-app.md#compatible-player-package).
 2. Leave autolinking **enabled** for `@theoplayer/react-native-analytics-mux`.
 3. Run `npx --no-install react-native spm sync` from the app root, then build and
    run the Xcode project.
@@ -36,8 +36,8 @@ required. It shares the installed base player and resolves the vendor
 `MuxStatsTHEOplayer` (0.15.0 or newer, below 1.0) and `MuxCore` (5.4.0 or newer,
 below 6.0) products.
 
-Use an SPM-enabled base-player archive; older player archives without a manifest
-cannot be used with this setup. It requires Swift tools 6.1 or later and
+Use `react-native-theoplayer` 11.11.0 or later; earlier player releases do not
+include SPM support. It requires Swift tools 6.1 or later and
 an iOS deployment target of 16 or later. The supported layout places
 the connector at `<app>/node_modules/@theoplayer/react-native-analytics-mux`,
 the base player at `<app>/node_modules/react-native-theoplayer`, and RN's React
