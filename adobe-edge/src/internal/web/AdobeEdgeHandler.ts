@@ -19,6 +19,7 @@ import {
 } from 'theoplayer';
 import { EventType } from './EventType';
 import AlloyClient, { Media, MediaTracker } from './Media';
+import { guardTracker } from './GuardedTracker';
 
 const TAG = 'AdobeConnector';
 
@@ -619,7 +620,7 @@ class AdobeEdgeHandler {
     }
     let tracker: MediaTracker;
     try {
-      tracker = media.getInstance();
+      tracker = guardTracker(media.getInstance());
     } catch (error) {
       // Leave the handler untouched, so a later loadedmetadata can still start a session.
       this.logDebug('startSession - could not create a tracker', error);
