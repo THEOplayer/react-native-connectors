@@ -38,6 +38,7 @@ class THEOplayerBitmovinRCTBitmovinAPI: NSObject, RCTBridgeModule {
             if let player = theView?.player,
                let config = bitmovinConfig as? [String:Any] {
                 let metadata = defaultMetadata as? [String:Any]
+                self.connectors[node]?.destroy()
                 let connector = BitmovinHandler(player: player, bitmovinConfig: config, defaultMetadata: metadata)
                 self.connectors[node] = connector
                 log("added connector to view \(node)")
